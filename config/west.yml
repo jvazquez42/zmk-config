@@ -10,5 +10,17 @@ manifest:
     - name: zmk
       remote: zmkfirmware
       import: app/west.yml
+    - name: zmk-cannonkeys-keyboards
+      url: https://github.com/cannonkeys/zmk-cannonkeys-keyboards
+      revision: main
+      path: modules/zmk-cannonkeys-keyboards
+    - name: zmk-config-hshs
+      url: https://github.com/beekeeb/zmk-config-hshs
+      revision: main
+      path: modules/zmk-config-hshs
+    - name: zmk-config
+      url: https://github.com/mmccoyd/zmk-config
+      revision: main
+      path: modules/zmk-config
   self:
     path: config
